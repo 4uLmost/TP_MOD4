@@ -11,7 +11,6 @@ public class KodePos
 {
     public static int getKodePos(Kelurahan kelurahan)
     {
-        // Array ini adalah "tabel" pencariannya
         int[] tableKodePos = {
             40266, // Batununggal
             40287, // Kujangsari
@@ -60,7 +59,6 @@ public class Program
 {
     public static void Main(string[] args)
     {
-        // Simulasi Bagian C
         Console.WriteLine("=== IMPLEMENTASI KODE POS ===");
         Kelurahan kelurahan1 = Kelurahan.Batununggal;
         Console.WriteLine("Kode Pos " + kelurahan1 + " adalah " + KodePos.getKodePos(kelurahan1));
@@ -68,8 +66,7 @@ public class Program
         Kelurahan kelurahan2 = Kelurahan.Maleer;
         Console.WriteLine("Kode Pos " + kelurahan2 + " adalah " + KodePos.getKodePos(kelurahan2));
 
-        // Simulasi Bagian E
-        Console.WriteLine("\n=== IMPLEMENTASI DOOR MACHINE ===");
+        Console.WriteLine("=== IMPLEMENTASI DOOR MACHINE ===");
         DoorMachine pintu = new DoorMachine();
         pintu.BukaPintu();
         pintu.BukaPintu();
