@@ -28,3 +28,52 @@ public class KodePos
         return tableKodePos[(int)kelurahan];
     }
 }
+
+// BAG 2
+public class DoorMachine
+{
+    public enum State { Terkunci, Terbuka };
+
+    private State currentState;
+
+    public DoorMachine()
+    {
+        currentState = State.Terkunci;
+        Console.WriteLine("Pintu terkunci");
+    }
+
+    public void BukaPintu()
+    {
+        currentState = State.Terbuka;
+        Console.WriteLine("Pintu tidak terkunci");
+    }
+
+    public void KunciPintu()
+    {
+        currentState = State.Terkunci;
+        Console.WriteLine("Pintu terkunci");
+    }
+}
+
+// BAG 3
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        // Simulasi Bagian C
+        Console.WriteLine("=== IMPLEMENTASI KODE POS ===");
+        Kelurahan kelurahan1 = Kelurahan.Batununggal;
+        Console.WriteLine("Kode Pos " + kelurahan1 + " adalah " + KodePos.getKodePos(kelurahan1));
+
+        Kelurahan kelurahan2 = Kelurahan.Maleer;
+        Console.WriteLine("Kode Pos " + kelurahan2 + " adalah " + KodePos.getKodePos(kelurahan2));
+
+        // Simulasi Bagian E
+        Console.WriteLine("\n=== IMPLEMENTASI DOOR MACHINE ===");
+        DoorMachine pintu = new DoorMachine();
+        pintu.BukaPintu();
+        pintu.BukaPintu();
+        pintu.KunciPintu();
+        pintu.KunciPintu();
+    }
+}
