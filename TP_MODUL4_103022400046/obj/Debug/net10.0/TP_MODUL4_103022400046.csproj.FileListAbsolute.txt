@@ -1,0 +1,5 @@
+C:\Users\4uLmost\source\repos\TP_MODUL4_103022400046\TP_MODUL4_103022400046\obj\Debug\net10.0\TP_MODUL4_103022400046.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4uLmost\source\repos\TP_MODUL4_103022400046\TP_MODUL4_103022400046\obj\Debug\net10.0\TP_MODUL4_103022400046.AssemblyInfoInputs.cache
+C:\Users\4uLmost\source\repos\TP_MODUL4_103022400046\TP_MODUL4_103022400046\obj\Debug\net10.0\TP_MODUL4_103022400046.AssemblyInfo.cs
+C:\Users\4uLmost\source\repos\TP_MODUL4_103022400046\TP_MODUL4_103022400046\obj\Debug\net10.0\TP_MODUL4_103022400046.csproj.CoreCompileInputs.cache
+C:\Users\4uLmost\source\repos\TP_MODUL4_103022400046\TP_MODUL4_103022400046\obj\Debug\net10.0\TP_MODUL4_103022400046.sourcelink.json
